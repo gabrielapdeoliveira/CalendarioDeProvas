@@ -14,8 +14,7 @@ Os experimentos foram realizados em um subgrafo de 10.000 vértices extraído da
 
 ## Requisitos
 
-- Python 3 (os algoritmos utilizam apenas a biblioteca padrão)
-- `pandas` e `matplotlib` (para geração dos gráficos)
+- Python 3, `pandas` e `matplotlib` (bibliotecas necessárias para geração dos gráficos)
 
 ## Execução
 
